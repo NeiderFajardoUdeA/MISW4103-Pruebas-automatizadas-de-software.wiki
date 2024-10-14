@@ -1,5 +1,10 @@
-Welcome to the MISW4103-Pruebas-automatizadas-de-software wiki!
 
-[Modelo de dominio](Modelo-de-dominio-Ghost)
+# Pruebas Automatizadas de software
+## Grupo 33
+
 
 [Listado de Funcionalidades](Listado-de-Funcionalidades)
+
+[Modelo GUI](Modelo-GUI)
+
+[Modelo de dominio](Modelo-de-dominio-Ghost)
