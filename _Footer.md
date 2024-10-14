@@ -1,0 +1,1 @@
+Si requiere hacer zoom en la imagen, por favor descárguela o cópiela en su ordenador.
